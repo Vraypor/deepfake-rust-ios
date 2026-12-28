@@ -1,0 +1,41 @@
+{
+  "name": "deepfake rust",
+  "identifier": "com.vraypor.deepfake.rust.source",
+  "subtitle": "Test version",
+  "iconURL": "https://raw.githubusercontent.com/Vraypor/deepfake-rust-ios/main/icon.png",
+  "tintColor": "#399ec6",
+  "nsfw": false,
+  "apps": [
+    {
+      "name": "deepfake rust",
+      "bundleIdentifier": "com.vraypor.deepfake.rust",
+      "developerName": "Vraypor",
+      "subtitle": "Test version",
+      "localizedDescription": "A test version of deepfake for iPhone.",
+      "iconURL": "https://raw.githubusercontent.com/Vraypor/deepfake-rust-ios/main/icon.png",
+      "tintColor": "#399ec6",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.3.9",
+      "versionDate": "2026-12-28T04:51:50.595Z",
+      "versionDescription": "First test version: sign in with your deepfake account under the gear. Home, playlists, search and the player. Artists, albums, lyrics, Stats and downloads aren't in it yet.",
+      "downloadURL": "https://github.com/Vraypor/deepfake-rust-ios/releases/download/v0.3.9/deepfake-rust.ipa",
+      "size": 5415596,
+      "versions": [
+        {
+          "version": "0.3.9",
+          "buildVersion": "9",
+          "date": "2026-12-28T04:51:50.595Z",
+          "localizedDescription": "First test version: sign in with your deepfake account under the gear. Home, playlists, search and the player. Artists, albums, lyrics, Stats and downloads aren't in it yet.",
+          "downloadURL": "https://github.com/Vraypor/deepfake-rust-ios/releases/download/v0.3.9/deepfake-rust.ipa",
+          "size": 5415596,
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
