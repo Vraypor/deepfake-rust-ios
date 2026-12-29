@@ -1,37 +1,37 @@
 {
   "name": "deepfake rust",
   "identifier": "com.vraypor.deepfake.rust.source",
-  "subtitle": "Test version",
   "iconURL": "https://raw.githubusercontent.com/Vraypor/deepfake-rust-ios/main/icon.png",
   "tintColor": "#399ec6",
+  "subtitle": "Test version",
   "nsfw": false,
   "apps": [
     {
       "name": "deepfake rust",
       "bundleIdentifier": "com.vraypor.deepfake.rust",
       "developerName": "Vraypor",
-      "subtitle": "Test version",
-      "localizedDescription": "A test version of deepfake for iPhone.",
       "iconURL": "https://raw.githubusercontent.com/Vraypor/deepfake-rust-ios/main/icon.png",
       "tintColor": "#399ec6",
+      "subtitle": "Test version",
+      "localizedDescription": "A test version of deepfake for iPhone.",
       "category": "entertainment",
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.3.16",
-      "versionDate": "2026-12-28T08:15:13.829Z",
-      "versionDescription": "Lyrics, the queue, song menus, folders and smart playlists, artist and album pages, SoundCloud, sound settings, downloads, Stats and Your recap, pins, your own covers and song names, and find, sort and select in lists. Your account now syncs both ways: what you change here changes your library everywhere.",
-      "downloadURL": "https://github.com/Vraypor/deepfake-rust-ios/releases/download/v0.3.16/deepfake-rust.ipa",
-      "size": 6187462,
+      "version": "0.3.24",
+      "versionDate": "2026-12-29T03:58:17.758Z",
+      "versionDescription": "Covers, spacing, the account pages and search fields now look like deepfake. Home mixes, new releases, sharing to an Instagram story, imports, Last.fm, listening together, computer sync, sleep timer, app icons and every setting are in.",
+      "downloadURL": "https://github.com/Vraypor/deepfake-rust-ios/releases/download/v0.3.24/deepfake-rust.ipa",
+      "size": 8895978,
       "versions": [
         {
-          "version": "0.3.16",
-          "buildVersion": "16",
-          "date": "2026-12-28T08:15:13.829Z",
-          "localizedDescription": "Lyrics, the queue, song menus, folders and smart playlists, artist and album pages, SoundCloud, sound settings, downloads, Stats and Your recap, pins, your own covers and song names, and find, sort and select in lists. Your account now syncs both ways: what you change here changes your library everywhere.",
-          "downloadURL": "https://github.com/Vraypor/deepfake-rust-ios/releases/download/v0.3.16/deepfake-rust.ipa",
-          "size": 6187462,
+          "version": "0.3.24",
+          "buildVersion": "24",
+          "date": "2026-12-29T03:58:17.758Z",
+          "localizedDescription": "Covers, spacing, the account pages and search fields now look like deepfake. Home mixes, new releases, sharing to an Instagram story, imports, Last.fm, listening together, computer sync, sleep timer, app icons and every setting are in.",
+          "downloadURL": "https://github.com/Vraypor/deepfake-rust-ios/releases/download/v0.3.24/deepfake-rust.ipa",
+          "size": 8895978,
           "minOSVersion": "16.0"
         }
       ]
